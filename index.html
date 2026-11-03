@@ -518,12 +518,12 @@ dialog button { font: 500 14px var(--body); background: none; color: #ece6da; bo
     </li><li class="item open" id="contracting-sentinel">
       <button class="row" type="button" data-id="contracting-sentinel" aria-expanded="true" aria-controls="d-contracting-sentinel">
         <span class="when">Jul 2026</span>
-        <span class="main"><span class="name">Contracting-Gap Sentinel</span><span class="title">A Monday-morning check that every deal's paperwork is complete</span><span class="summary">Every Monday at 8am it checks that every won deal has its signed contract on file, and puts anything outstanding in front of me before the sales operations meeting.</span></span>
+        <span class="main"><span class="name">Contracting-Gap Sentinel</span><span class="title">A Monday-morning check that every deal's paperwork is complete</span><span class="summary">Every Monday morning it checks every won deal against the CRM and the folder of signed contracts, and emails me anything outstanding, with a link to each record.</span></span>
         <span class="tags"><span class="chip">Sales systems</span><span class="chip">Contracts and deals</span></span>
         <span class="status live">Weekly</span>
         <span class="toggle">Close<svg class="caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M6 1v10M1 6h10" stroke="currentColor" stroke-width="1.6" fill="none"/></svg></span>
       </button>
-      <div class="detail" id="d-contracting-sentinel"><div class="cols"><div class="stack"><div><h3>The idea</h3><p>Between a deal being won and its contract being filed, things can sit waiting on a signature or an upload. A weekly check means nothing waits unnoticed.</p></div><div><h3>How it works</h3><ol class="steps" style="--n:4"><li>Every Monday at 8am, it reads every deal and contract in the CRM.</li><li>It lists anything outstanding, most urgent first.</li><li>The list lands in my Slack before the weekly sales operations meeting.</li><li>Each week is saved, so the trend over time is visible.</li></ol></div></div><div class="stack"><div><h3>What it has done</h3><div class="figures"><div class="figure"><b>14</b><span>items raised on its first run</span></div><div class="figure"><b>14</b><span>of them closed by October</span></div></div><p class="asof" style="margin-top:8px">First run 6 July, follow-up 5 October 2026</p></div><div><h3>Built with</h3><div class="tools"><span class="chip">Claude Code</span><span class="chip">Attio</span><span class="chip">Slack</span></div></div></div></div><div class="detail-end"><button class="close-build" type="button" data-close="contracting-sentinel">Close Contracting-Gap Sentinel ×</button></div></div>
+      <div class="detail" id="d-contracting-sentinel"><div class="cols"><div class="stack"><div><h3>The idea</h3><p>Between a deal being won and its contract being filed, things can sit waiting on a signature or an upload. A weekly check means nothing waits unnoticed.</p><p>In October I rebuilt it to run in the cloud on a schedule, so it no longer depends on my laptop being open, and taught it to check the signed copies as well as the CRM.</p></div><div><h3>How it works</h3><ol class="steps" style="--n:4"><li>Every Monday at 8.30, it reads every deal and contract in the CRM.</li><li>It checks them against the folder of signed contracts, so a signed copy the CRM hasn't caught up with is flagged too.</li><li>It lists anything outstanding, most urgent first, with a link to the deal, the contract and the signed copy.</li><li>The report lands in my inbox before the weekly sales operations meeting.</li></ol></div></div><div class="stack"><div><h3>What it has done</h3><div class="figures"><div class="figure"><b>14</b><span>items raised on its first run</span></div><div class="figure"><b>14</b><span>of them closed by October</span></div></div><p class="asof" style="margin-top:8px">First run 6 July, follow-up 5 October 2026. Rebuilt 22 October 2026</p></div><div><h3>Built with</h3><div class="tools"><span class="chip">Claude Code</span><span class="chip">Attio</span><span class="chip">Google Drive</span><span class="chip">Gmail</span></div></div></div></div><div class="detail-end"><button class="close-build" type="button" data-close="contracting-sentinel">Close Contracting-Gap Sentinel ×</button></div></div>
     </li><li class="item open" id="deal-desk-queue">
       <button class="row" type="button" data-id="deal-desk-queue" aria-expanded="true" aria-controls="d-deal-desk-queue">
         <span class="when">Sep 2026</span>
@@ -538,12 +538,12 @@ dialog button { font: 500 14px var(--body); background: none; color: #ece6da; bo
   <section class="other" id="other-work">
     <h2>Other work</h2>
     <p>Smaller pieces that support the builds above.</p>
-    <ul id="other"><li id="ecovadis"><span class="when">Oct 2026</span><span><b>EcoVadis sustainability rating</b><span class="line">Led the company’s first EcoVadis sustainability assessment through to submission. Rated in the 80th percentile of assessed companies on the first attempt, with full marks for policies in two of the four themes.</span></span></li><li id="policy-library"><span class="when">Sep 2026</span><span><b>Policy library</b><span class="line">One index and exactly one current copy of every security policy, so every person and every tool quotes the same version.</span></span></li><li id="policy-refresh"><span class="when">May 2026</span><span><b>16 security policies</b><span class="line">Wrote or rewrote 16 security and compliance policies, from encryption and incident response to business continuity.</span></span></li><li id="mfa-comms"><span class="when">Sep 2026</span><span><b>Two-step login message</b><span class="line">Wrote the company-wide message asking everyone to set up two-step login before the deadline: one action, one date, plain words.</span></span></li></ul>
+    <ul id="other"><li id="ecovadis"><span class="when">Oct 2026</span><span><b>EcoVadis sustainability rating</b><span class="line">Led the company’s first EcoVadis sustainability assessment through to submission. Awarded a Bronze medal on the first attempt, in the 80th percentile of assessed companies, with full marks for policies in two of the four themes.</span></span></li><li id="deal-desk-october"><span class="when">Oct 2026</span><span><b>Deal Desk in October</b><span class="line">Handled nearly 200 requests from 81 colleagues and customers across sales, account management, legal and finance, from security questionnaires and contract security clauses to order forms, supplier portals and CRM fixes.</span></span></li><li id="policy-library"><span class="when">Sep 2026</span><span><b>Policy library</b><span class="line">One index and exactly one current copy of every security policy, so every person and every tool quotes the same version.</span></span></li><li id="policy-refresh"><span class="when">May 2026</span><span><b>16 security policies</b><span class="line">Wrote or rewrote 16 security and compliance policies, from encryption and incident response to business continuity.</span></span></li><li id="mfa-comms"><span class="when">Sep 2026</span><span><b>Two-step login message</b><span class="line">Wrote the company-wide message asking everyone to set up two-step login before the deadline: one action, one date, plain words.</span></span></li></ul>
   </section>
 
   <div class="foot" id="page-end">
     <span>Figures come from the tools' own records and are dated. Customer and colleague details in screenshots are hidden. <span id="optout">Visits are counted anonymously, with no cookies. A small visit counter is kept in your browser. <a href="#opt-out">Opt out</a>.</span></span>
-    <span>Updated 6 October 2026 · <a href="https://www.linkedin.com/in/mukudzei-chauruka-106ab4219/">LinkedIn</a></span>
+    <span>Updated 3 November 2026 · <a href="https://www.linkedin.com/in/mukudzei-chauruka-106ab4219/">LinkedIn</a></span>
   </div>
 </div>
 
@@ -681,19 +681,19 @@ const PROJECTS = [
   },
   {
     id: "contracting-sentinel", rank: 7, name: "Contracting-Gap Sentinel", title: "A Monday-morning check that every deal's paperwork is complete", areas: ["systems", "deals"], date: "2026-07-06", when: "Jul 2026", status: "Weekly",
-    summary: "Every Monday at 8am it checks that every won deal has its signed contract on file, and puts anything outstanding in front of me before the sales operations meeting.",
+    summary: "Every Monday morning it checks every won deal against the CRM and the folder of signed contracts, and emails me anything outstanding, with a link to each record.",
     main: [
-      { h: "The idea", p: ["Between a deal being won and its contract being filed, things can sit waiting on a signature or an upload. A weekly check means nothing waits unnoticed."] },
+      { h: "The idea", p: ["Between a deal being won and its contract being filed, things can sit waiting on a signature or an upload. A weekly check means nothing waits unnoticed.", "In October I rebuilt it to run in the cloud on a schedule, so it no longer depends on my laptop being open, and taught it to check the signed copies as well as the CRM."] },
       { h: "How it works", steps: [
-        "Every Monday at 8am, it reads every deal and contract in the CRM.",
-        "It lists anything outstanding, most urgent first.",
-        "The list lands in my Slack before the weekly sales operations meeting.",
-        "Each week is saved, so the trend over time is visible."
+        "Every Monday at 8.30, it reads every deal and contract in the CRM.",
+        "It checks them against the folder of signed contracts, so a signed copy the CRM hasn't caught up with is flagged too.",
+        "It lists anything outstanding, most urgent first, with a link to the deal, the contract and the signed copy.",
+        "The report lands in my inbox before the weekly sales operations meeting."
       ] }
     ],
     side: [
-      { h: "What it has done", figures: [["14", "items raised on its first run"], ["14", "of them closed by October"]], asof: "First run 6 July, follow-up 5 October 2026" },
-      { tools: ["Claude Code", "Attio", "Slack"] }
+      { h: "What it has done", figures: [["14", "items raised on its first run"], ["14", "of them closed by October"]], asof: "First run 6 July, follow-up 5 October 2026. Rebuilt 22 October 2026" },
+      { tools: ["Claude Code", "Attio", "Google Drive", "Gmail"] }
     ]
   },
   {
@@ -716,7 +716,8 @@ const PROJECTS = [
 ];
 
 const OTHER = [
-  { id: "ecovadis", title: "EcoVadis sustainability rating", areas: ["security"], date: "2026-10-09", when: "Oct 2026", line: "Led the company’s first EcoVadis sustainability assessment through to submission. Rated in the 80th percentile of assessed companies on the first attempt, with full marks for policies in two of the four themes." },
+  { id: "ecovadis", title: "EcoVadis sustainability rating", areas: ["security"], date: "2026-10-09", when: "Oct 2026", line: "Led the company’s first EcoVadis sustainability assessment through to submission. Awarded a Bronze medal on the first attempt, in the 80th percentile of assessed companies, with full marks for policies in two of the four themes." },
+  { id: "deal-desk-october", title: "Deal Desk in October", areas: ["deals", "security"], date: "2026-11-03", when: "Oct 2026", line: "Handled nearly 200 requests from 81 colleagues and customers across sales, account management, legal and finance, from security questionnaires and contract security clauses to order forms, supplier portals and CRM fixes." },
   { id: "policy-library", title: "Policy library", areas: ["security"], date: "2026-09-24", when: "Sep 2026", line: "One index and exactly one current copy of every security policy, so every person and every tool quotes the same version." },
   { id: "policy-refresh", title: "16 security policies", areas: ["security"], date: "2026-05-05", when: "May 2026", line: "Wrote or rewrote 16 security and compliance policies, from encryption and incident response to business continuity." },
   { id: "mfa-comms", title: "Two-step login message", areas: ["security"], date: "2026-09-07", when: "Sep 2026", line: "Wrote the company-wide message asking everyone to set up two-step login before the deadline: one action, one date, plain words." }
